@@ -14,28 +14,29 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/xxxuan42/evejs-mod-evejs-moonscan-all/releases/download/v1.1.2/evejs-moonscan-all-1.1.2.zip"
+      "url": "https://github.com/xxxuan42/evejs-mod-evejs-moonscan-all/releases/download/v1.2.0/evejs-moonscan-all-1.2.0.zip"
     }
   ],
   "evejsVersions": [
-    "261126.2"
+    "261126.2",
+    "261130.2"
   ],
   "featured": false,
   "highlights": [],
   "history": [],
   "id": "evejs-moonscan-all",
-  "publishedAt": "2026-11-27",
+  "publishedAt": "2026-12-01",
   "readme": [
-    "- 探针本身的行为不变：仍按 `explosionDelay`（属性 281）等待、按 `maxVelocity`（属性 37）飞行。\n- 组成包未安装 / 指定星系不在包内（例如 Pochven）时，保持服务端原本的失败关闭行为：只回传探针实际命中的那颗卫星。\n- **仅支持 EveJS `261126.2`**（服务端 `E:\\Xuan\\YX\\EVE-X4\\EveJS-261125.3`）与客户端 `3724492`\n  （客户端 `D:\\XUAN\\EVE-3724492`）；老版本服务端不再兼容。需要启动器提供注入总线（`globalThis.__evejsMods`）。\n- 客户端契约已在 `3724492` 上复核：`OnMoonScanComplete(moonID, {typeID: 丰度})` 与\n  `OnScanNoMaterials(moonID)` 名称、参数均未变化，「卫星探测和分析」仍按字典渲染，无需客户端补丁。"
+    "- 探针本身的行为不变：仍按 `explosionDelay`（属性 281）等待、按 `maxVelocity`（属性 37）飞行。\n- 组成包未安装 / 指定星系不在包内（例如 Pochven）时，保持服务端原本的失败关闭行为：只回传探针实际命中的那颗卫星。\n- **兼容当前与上一版服务端：EveJS `261130.2` / `261126.2`**（服务端 `E:\\Xuan\\YX\\EVE-X4\\EveJS-261125.3`）与客户端 `3724492`\n  （客户端 `D:\\XUAN\\EVE-3724492`）；更老版本不再声明兼容。需要启动器提供注入总线（`globalThis.__evejsMods`）。\n- 客户端契约已在 `3724492` 上复核：`OnMoonScanComplete(moonID, {typeID: 丰度})` 与\n  `OnScanNoMaterials(moonID)` 名称、参数均未变化，「卫星探测和分析」仍按字典渲染，无需客户端补丁。"
   ],
   "repo": "https://github.com/xxxuan42/evejs-mod-evejs-moonscan-all",
   "requiresRestart": true,
-  "sha256": "57028bfbce34c441790f917616c74a097ba5ec725f4b4b5c99318ec1ffc26f1d",
-  "sizeBytes": 16294,
+  "sha256": "28e97444c95bf0dfaa05984395f92ecb5555377d4a993f86c3bdf74fb49f45b1",
+  "sizeBytes": 17424,
   "tags": [
     "卫星",
     "探测",
     "扫描"
   ],
-  "version": "1.1.2"
+  "version": "1.2.0"
 }
